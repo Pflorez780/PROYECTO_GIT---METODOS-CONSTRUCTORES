@@ -16,11 +16,28 @@ public class Main {
       int opcion = Integer.parseInt(leer());
       switch (opcion) {
         case 1:
-          
+           System.out.println("Escriba el nombre de su animal en minusculas.");
+           String opcionV = leer();
+          if (opcionV == "rinoceronte") {
+            System.out.println("numero de patas: " + rinoceronte.numeroPatas + "\n Habitat: " + rinoceronte.habitat + "\n Domestico: " + rinoceronte.domestico); 
+          }
+          else if (opcionV == "leon") {
+            System.out.println("numero de patas: " + leon.numeroPatas + "\n Habitat: " + leon.habitat + "\n Domestico: " + leon.domestico); 
+          }
+          else if (opcionV == "loro") {
+            System.out.println("numero de patas: " + loro.numeroPatas + "\n Habitat: " + loro.habitat + "\n Domestico: " + loro.domestico); 
+          }
+          else if (opcionV == "zorro") {
+            System.out.println("numero de patas: " + zorro.numeroPatas + "\n Habitat: " + zorro.habitat + "\n Domestico: " + zorro.domestico); 
+          }
           break;
         case 2:
-         
+         System.out.println("Escriba el nombre de su animal.");
           break;
+        default:
+          break;
+        
+        }
   }
 
 }
