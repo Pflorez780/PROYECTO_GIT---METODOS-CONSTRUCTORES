@@ -6,7 +6,10 @@ public class Main {
     Acuatico delfin = new Acuatico("salada", false, 1);
     Acuatico tortuga = new Acuatico(true, "dulce y salada", 1);
 
-    
+    terrestre rinoceronte = new terrestre(false, 4, "regiones tropicales");
+    terrestre leon = new terrestre(false, 4, "Sabana");
+    terrestre zorro = new terrestre(4, true, "Praderas");
+    terrestre loro = new terrestre(2, true, "regiones tropicales ");
   }
 
 }
