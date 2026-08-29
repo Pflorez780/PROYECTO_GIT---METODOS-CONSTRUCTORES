@@ -33,6 +33,19 @@ public class Main {
           break;
         case 2:
          System.out.println("Escriba el nombre de su animal.");
+         String opcionA = leer();
+          if (opcionA == "tiburon") {
+            System.out.println("Tipo de agua: " + tiburon.tipoAgua + "\n Tamaño en metros: " + tiburon.tamano + "\n Todo terreno: " + rinoceronte.todoTerreno); 
+          }
+          else if (opcionA == "delfin") {
+            System.out.println("Tipo de agua: " + delfin.tipoAgua + "\n Tamaño en metros: " + delfin.tamano + "\n Todo terreno: " + delfin.todoTerreno); 
+          }
+          else if (opcionA == "tortuga") {
+            System.out.println("Tipo de agua: " + tortuga.tipoAgua + "\n Tamaño en metros: " + tortuga.tamano + "\n Todo terreno: " + tortuga.todoTerreno); 
+          }
+          else if (opcionA == "ballena") {
+            System.out.println("Tipo de agua: " + ballena.tipoAgua + "\n Tamaño en metros: " + ballena.tamano + "\n Todo terreno: " + ballena.todoTerreno); 
+          }
           break;
         default:
           break;
