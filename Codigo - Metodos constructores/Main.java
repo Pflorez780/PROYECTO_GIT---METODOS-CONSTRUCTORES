@@ -48,6 +48,7 @@ public class Main {
           }
           break;
         default:
+          System.out.println("Opcion invalida"); 
           break;
         
         }
