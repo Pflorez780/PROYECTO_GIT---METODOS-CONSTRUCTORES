@@ -10,6 +10,17 @@ public class Main {
     terrestre leon = new terrestre(false, 4, "Sabana");
     terrestre zorro = new terrestre(4, true, "Praderas");
     terrestre loro = new terrestre(2, true, "regiones tropicales ");
+
+    System.out.println("seleccione una opcion de animal: \n 1. Terrestres. \n 2. Acuaticos.");
+      Scanner leer = new Scanner();
+      int opcion = Integer.parseInt(leer());
+      switch (opcion) {
+        case 1:
+          
+          break;
+        case 2:
+         
+          break;
   }
 
 }
